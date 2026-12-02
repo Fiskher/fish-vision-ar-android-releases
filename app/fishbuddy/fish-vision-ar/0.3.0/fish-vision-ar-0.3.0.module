@@ -1,0 +1,170 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "app.fishbuddy",
+    "module": "fish-vision-ar",
+    "version": "0.3.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fish-vision-ar-0.3.0.aar",
+          "url": "fish-vision-ar-0.3.0.aar",
+          "size": 472441,
+          "sha512": "d03bb93430d4b70e869cefb2675fc7e4423769d05f1f84a91975574812566e088fa55ca9165ac66c9a2d0971e8454988205599f33ccd85b02b949c0317582e0d",
+          "sha256": "e83fd98bc093c71f15928a8000f0c2d65d75c127651a770f0e44ed5d5df652c4",
+          "sha1": "0f45164f947dad2f75c94eb3da7d9326c180e4c6",
+          "md5": "dcc2eda6a44983d67e4d2007a2428e63"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2025.12.01"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.runtime",
+          "module": "runtime"
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "com.google.ar",
+          "module": "core",
+          "version": {
+            "requires": "1.52.0"
+          }
+        },
+        {
+          "group": "org.tensorflow",
+          "module": "tensorflow-lite-support",
+          "version": {
+            "requires": "0.5.0"
+          }
+        },
+        {
+          "group": "org.tensorflow",
+          "module": "tensorflow-lite-metadata",
+          "version": {
+            "requires": "0.5.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "5.3.2"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core",
+          "version": {
+            "requires": "1.18.0"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-runtime-compose",
+          "version": {
+            "requires": "2.10.0"
+          }
+        },
+        {
+          "group": "de.javagl",
+          "module": "obj",
+          "version": {
+            "requires": "0.4.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fish-vision-ar-0.3.0.aar",
+          "url": "fish-vision-ar-0.3.0.aar",
+          "size": 472441,
+          "sha512": "d03bb93430d4b70e869cefb2675fc7e4423769d05f1f84a91975574812566e088fa55ca9165ac66c9a2d0971e8454988205599f33ccd85b02b949c0317582e0d",
+          "sha256": "e83fd98bc093c71f15928a8000f0c2d65d75c127651a770f0e44ed5d5df652c4",
+          "sha1": "0f45164f947dad2f75c94eb3da7d9326c180e4c6",
+          "md5": "dcc2eda6a44983d67e4d2007a2428e63"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fish-vision-ar-0.3.0-sources.jar",
+          "url": "fish-vision-ar-0.3.0-sources.jar",
+          "size": 170307,
+          "sha512": "114dfb0a887ed852100443a59a0fe928452763cb513f41293723a973b965808dcca309a31f856193ead524fcf226eaf5a9267bab656f694f712004a62077e915",
+          "sha256": "4bcd5492369b43b79ba43b61b15c0178d43948e25118d7ff672ce978dff217bd",
+          "sha1": "c536cb91c5df00021d10508a838b3ebf1bf2d052",
+          "md5": "878637cab1d2788334dce2d50f2bf6cd"
+        }
+      ]
+    }
+  ]
+}
